@@ -1,0 +1,127 @@
+.title {
+    font-style: italic;
+    color: rgb(0, 0, 0);
+}
+h1, h2, h3, p {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 5px;
+    color: steelblue;
+}
+.items {
+    display: flex;
+    justify-content: center;
+}
+.item {
+    display: flex;
+    flex-direction: column;
+    margin: 10px; 
+}
+.portrait {
+    width:auto;
+    height: 100px;
+}
+.title {
+    font-style: italic;
+    color: rgb(0, 0, 0);
+}
+h1, h2, h3, p {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+.items {
+    display: flex;
+    justify-content: center;
+}
+.item {
+    display: flex;
+    flex-direction: column;
+    box-shadow:5px 5px 5px rgb(255, 123, 0);
+    margin: 10px;
+    background-color: gainsboro;
+}
+.portrait {
+    width:auto;
+    height: 350px;
+}
+img {
+   border: 20px solid rgb(242, 147, 5);	    
+}
+img {
+   border-radius: 8px;  
+}
+img {
+   opacity: 0,75;	    
+}
+img:hover {
+   opacity: 0.75;	    
+}
+body{
+    background-image: url("Background for IPhone Store.jpg");
+    background-size: cover;
+}
+table, tr, th, td {
+   border: 2px solid black;
+   border-collapse: collapse;
+
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab {
+    background-color: gainsboro;
+    width: 300px;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+h1.name {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: black;
+}
+h2.price {
+    font-size: 38px;
+    color: black;
+}
+
+.list {
+    list-style-type: disc;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.list li {
+    margin-top: 20px;
+    color: black;
+}
+
+hr {
+    height: 7px;
+    width: 80%;
+    margin: auto;
+    background-color: rgb(219, 84, 75);
+    border: none;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+button {
+  background-color: rgba(219, 85, 75, 0.616);
+  border-radius: 8px;
+  color: white;
+  padding: 8px;
+  border: none;
+  font-size: 20pt;
+}
+button:hover {
+  transform: scale(1.2, 1.2);
+  background-color: rgb(219, 85, 75);
+  cursor: pointer;
+}
